@@ -86,13 +86,16 @@ The dataset contains employee information including:
 
 ```
 Workforce_Attrition_Project/
-│
-├── app.py
-├── attrition_analysis.ipynb
-├── palo_alto.csv
-├── README.md
-├── requirements.txt
-└── assets/
+|
+|-- screenshots/
+|-- .gitignore
+|-- app.py
+|-- attrition_analysis.ipynb
+|-- Executive summary.pdf
+|-- palo_alto.csv
+|-- README.md
+|-- requirements.txt
+|-- Research paper.pdf
 ```
 
 ---
